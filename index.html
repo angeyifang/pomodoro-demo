@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="mode-indicator" id="modeIndicator">工作时间</div>
+
+    <div class="timer-circle">
+      <div class="timer-display" id="timerDisplay">25:00</div>
+      <div class="session-info" id="sessionInfo">第 1 个番茄</div>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-primary" id="startBtn">开始</button>
+      <button class="btn btn-secondary" id="resetBtn">重置</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-label">今日完成</span>
+        <span class="stat-value" id="todayCount">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">总计完成</span>
+        <span class="stat-value" id="totalCount">0</span>
+      </div>
+    </div>
+
+    <div class="history">
+      <h3>历史记录</h3>
+      <div id="historyList"></div>
+    </div>
+  </div>
+
+  <script src="store.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>
